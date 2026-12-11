@@ -2,7 +2,7 @@
 
 A custom 16-bit microcontroller designed from scratch in SystemVerilog and running
 on a **Digilent Nexys A7** FPGA board at 100 MHz. It has its own instruction set,
-a 3-stage pipeline, a 10-source interrupt controller and a set of memory-mapped
+a 4-stage pipeline, a 10-source interrupt controller and a set of memory-mapped
 peripherals (GPIO, timers, PWM, watchdog, 7-segment display). Programs are written
 in assembly and loaded into the chip over UART without re-synthesizing the design.
 
@@ -17,7 +17,7 @@ The demo runs `EXAMPLES/counter_leds.asm`: a seconds counter on the 7-segment di
 ## Features
 
 - **CPU:** 16-bit data path, 32 general-purpose registers, 48-bit instructions, 41 instructions
-- **Pipeline:** 3 stages (fetch, decode, execute) with flush on jumps, calls and interrupts
+- **Pipeline:** 4 stages (fetch, decode, execute) with flush on jumps, calls and interrupts
 - **Memory:** 2048 × 48-bit program memory (flash), 256 × 16-bit data RAM, hardware stack in RAM
 - **Interrupts:** 10 sources (5 timers, 5 buttons), per-source enable mask, fixed priority, global `EI` / `DI`
 - **Peripherals:** 16 GPIO pins with direction control, 16 LEDs, 16 switches, 5 buttons with debouncer,
