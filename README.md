@@ -63,7 +63,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    F["Fetch<br/>flash → instruction register"] --> D["Decode<br/>opcode, registers,<br/>immediate, address"] --> E["Execute<br/>controller drives ALU,<br/>RAM, ports, PC"]
+    F["Fetch<br/>flash read (registered)"] --> I["Instruction register"] --> D["Decode<br/>opcode, registers,<br/>immediate, address"] --> E["Execute<br/>controller drives ALU,<br/>RAM, ports, PC"]
 ```
 
 Jumps, calls, returns and interrupts flush the instructions that are already in the
