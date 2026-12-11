@@ -2,7 +2,7 @@
 
 A custom 16-bit microcontroller designed from scratch in SystemVerilog and running
 on a **Digilent Nexys A7** FPGA board at 100 MHz. It has its own instruction set,
-a 4-stage pipeline, a 10-source interrupt controller and a set of memory-mapped
+a 4-stage pipeline, a 10-source interrupt controller and a set of port-mapped
 peripherals (GPIO, timers, PWM, watchdog, 7-segment display). Programs are written
 in assembly and loaded into the chip over UART without re-synthesizing the design.
 
